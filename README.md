@@ -1,35 +1,88 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4353FF,100:146EF5&height=200&section=header&text=Naeem%20Akram&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Webflow%20Developer%20%7C%20Frontend%20Developer&descAlignY=56&descSize=20" alt="Naeem Akram banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1020,40:4353FF,100:146EF5&height=280&section=header&text=Naeem%20Akram&fontSize=70&fontColor=ffffff&fontAlignY=42&animation=fadeIn&stroke=ffffff&strokeWidth=1&desc=Webflow%20Developer%20%E2%80%A2%20Frontend%20Developer&descSize=22&descAlignY=62&descAlign=50" alt="Naeem Akram banner" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=4353FF&center=true&vCenter=true&width=640&lines=Figma+%E2%86%92+Pixel-perfect+Webflow+builds;CMS+Collections+%7C+Components+%7C+Props;Finsweet+Attributes+%2B+Custom+JS;Zapier+%26+Make+automation+workflows;Fast%2C+SEO-friendly%2C+responsive+sites" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=700&color=4F8CFF&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B+I'm+Naeem;I+turn+Figma+designs+into+Webflow+magic+%E2%9C%A8;CMS+Collections+%7C+Components+%7C+Props;Finsweet+Attributes+%2B+Custom+JavaScript;Automating+workflows+with+Zapier+%26+Make+%E2%9A%A1;Fast%2C+SEO-ready%2C+responsive+websites+%F0%9F%9A%80" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/naeemakraam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:naeem.comsats.bscs@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Lahore,%20Pakistan-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=naeem92&style=for-the-badge&color=4353FF&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/naeemakraam"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:naeem.comsats.bscs@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Lahore%2C%20PK-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Projects-2EA043?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to projects" />
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-2%2B%20Years-4353FF?style=flat-square" alt="Experience" />
+  <img src="https://img.shields.io/badge/Focus-Webflow%20CMS-146EF5?style=flat-square&logo=webflow&logoColor=white" alt="Focus" />
+  <img src="https://komarev.com/ghpvc/?username=naeem92&style=flat-square&color=4353FF&label=Profile+Views" alt="Profile views" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
 
 ## 💫 About Me
 
-- 🎓 **BSCS Graduate** — COMSATS University Islamabad (2020 – 2024)
-- 💼 **Webflow Developer** at **WalQalum Technology** — building CMS-driven websites for international clients
-- 🎨 Turning **Figma designs** into pixel-accurate, high-performance **Webflow** builds
-- 🧩 Specialised in **CMS Collections, Components, Component Properties (props) & Variants**
-- 🌍 Setting up **Webflow Localization** for multi-language sites (CMS, SEO, locale layouts)
-- ⚙️ Automating forms & CMS with **Zapier** and **Make** → CRMs, Google Sheets, Slack, email tools
-- 🚀 Focused on **Core Web Vitals, on-page SEO, accessibility** and clean, reusable structure
-- 🏆 Merit-based laptop (PM Laptop Scheme 2023) · Fully funded 4-year **HEC scholarship**
-- 📫 Reach me at **[naeem.comsats.bscs@gmail.com](mailto:naeem.comsats.bscs@gmail.com)**
+<table>
+  <tr>
+    <td width="58%" valign="top">
 
----
+I'm a **Webflow Developer** with **2+ years** of experience building responsive, **CMS-driven websites** for international clients. I love taking a design from **Figma** to a **pixel-perfect, lightning-fast** Webflow build, with clean structure and reusable components that clients can edit with ease.
+
+- 🏢 &nbsp;Currently **Webflow Developer** @ **WalQalum Technology**
+- 🎓 &nbsp;**BSCS** — COMSATS University Islamabad *(2020 – 2024)*
+- 🌍 &nbsp;Building **multi-language** sites with Webflow Localization
+- ⚡ &nbsp;Connecting Webflow to CRMs, Sheets & Slack with **Zapier / Make**
+- 📈 &nbsp;Obsessed with **Core Web Vitals, SEO & accessibility**
+- 🏆 &nbsp;Fully funded **HEC scholarship** · PM Laptop Scheme **2023** award
+- 🎮 &nbsp;Off-screen: video games & tech blogs
+
+</td>
+    <td width="42%" align="center" valign="middle">
+      <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="100%" alt="Developer at work" />
+    </td>
+  </tr>
+</table>
+
+```javascript
+const naeem = {
+  role:       "Webflow Developer · Frontend Developer",
+  company:    "WalQalum Technology",
+  location:   "Lahore, Pakistan 🇵🇰",
+  webflow:    ["CMS Collections", "Components & Props", "Variants", "Localization", "Interactions"],
+  extensions: ["Finsweet Attributes", "Custom HTML / CSS / JS"],
+  automation: ["Zapier", "Make"],
+  languages:  { english: "Professional", urdu: "Native" },
+  motto:      "Clean structure. Fast pages. Happy clients.",
+};
+```
+
+### ⚡ What I Do
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-Figma%20→%20Webflow-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma to Webflow" /><br/>
+      <sub>Pixel-accurate, responsive builds across every breakpoint</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-CMS%20%26%20Components-146EF5?style=for-the-badge&logo=webflow&logoColor=white" alt="CMS and Components" /><br/>
+      <sub>Collections, multi-reference fields, props &amp; variants</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-Custom%20Code-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Custom code" /><br/>
+      <sub>Finsweet, interactions, form logic &amp; third-party embeds</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-Automation-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Automation" /><br/>
+      <sub>Forms &amp; CMS wired to CRMs, Sheets, Slack &amp; email</sub>
+    </td>
+  </tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
 
 ## 🛠️ Tech Stack
 
@@ -76,33 +129,6 @@
 
 ---
 
-## 🚀 Featured Webflow Projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>💳 Deem</h3>
-      <sub>Fintech / Credit Card Website</sub>
-      <p>CMS Collections, localisation, responsive layouts, custom code and reusable components with props.</p>
-      <a href="https://deem-4edbb2.webflow.io/"><img src="https://img.shields.io/badge/Live%20Site-146EF5?style=flat-square&logo=webflow&logoColor=white" alt="Deem live site" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>📦 Bubble Pack</h3>
-      <sub>Packaging Website</sub>
-      <p>Page builds, CMS setup, responsive design, custom HTML/CSS/JS, new sections and performance work.</p>
-      <a href="https://bubblepack-2-0-a7b8b6.webflow.io/"><img src="https://img.shields.io/badge/Live%20Site-146EF5?style=flat-square&logo=webflow&logoColor=white" alt="Bubble Pack live site" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🛡️ GRCI</h3>
-      <sub>Governance, Risk &amp; Compliance Platform</sub>
-      <p>CMS-driven build with structured collections, integrations and automated lead-routing workflows.</p>
-      <a href="https://grci.net/"><img src="https://img.shields.io/badge/Live%20Site-146EF5?style=flat-square&logo=webflow&logoColor=white" alt="GRCI live site" /></a>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -112,12 +138,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=naeem92&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
-<p align="center">
-  🗣️ English (professional) · Urdu (native) &nbsp;|&nbsp; 🎮 Video games · 📰 Tech blogs
 </p>
 
 <p align="center">
